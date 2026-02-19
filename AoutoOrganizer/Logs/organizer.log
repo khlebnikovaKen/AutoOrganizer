@@ -1,0 +1,282 @@
+[2026-02-20 01:51:12] [INFO] =====================================
+[2026-02-20 01:51:12] [INFO]     AutoOrganizer Pro v2.0
+[2026-02-20 01:51:12] [INFO] =====================================
+[2026-02-20 01:51:12] [INFO] Папка: C:\Users\Maria\Downloads
+[2026-02-20 01:51:12] [INFO] 
+[2026-02-20 01:51:12] [INFO] Горячие клавиши настроены: Ctrl+Shift+S, Ctrl+Shift+W, Ctrl+Shift+T
+[2026-02-20 01:51:12] [INFO] (Работают через консоль: O, W, T)
+[2026-02-20 01:51:13] [INFO] Веб-интерфейс: http://localhost:5000
+[2026-02-20 01:51:13] [INFO] Наблюдение за папкой запущено
+[2026-02-20 01:51:13] [INFO] Команды:
+[2026-02-20 01:51:13] [INFO]   [O] - Организовать сейчас
+[2026-02-20 01:51:13] [INFO]   [D] - Найти дубликаты
+[2026-02-20 01:51:13] [INFO]   [A] - Архивировать старые
+[2026-02-20 01:51:13] [INFO]   [W] - Открыть веб-интерфейс
+[2026-02-20 01:51:13] [INFO]   [T] - Вкл/выкл наблюдение
+[2026-02-20 01:51:13] [INFO]   [Q] - Выход
+[2026-02-20 01:51:13] [INFO] 
+[2026-02-20 01:51:31] [INFO] Ручная организация всех файлов...
+[2026-02-20 01:51:31] [ERROR] Ошибка организации C:\Users\Maria\Downloads\Materialy_dlya_trenera_Uchimsya_govorit_net_zaschita_ot_manipulyatsii_774.docx | Exception: The process cannot access the file because it is being used by another process.
+[2026-02-20 01:51:31] [ERROR] Ошибка организации C:\Users\Maria\Downloads\Nam_s_toboy_doverili_provesti_meropriatie__nam_nu.docx | Exception: The process cannot access the file because it is being used by another process.
+[2026-02-20 01:51:31] [ERROR] Ошибка организации C:\Users\Maria\Downloads\prilozhenie_1_grafik_-_plan.docx | Exception: The process cannot access the file because it is being used by another process.
+[2026-02-20 01:51:31] [ERROR] Ошибка организации C:\Users\Maria\Downloads\prilozhenie_2_individuaalnoe_zadanie.docx | Exception: The process cannot access the file because it is being used by another process.
+[2026-02-20 01:51:31] [INFO] Организовано файлов: 4
+[2026-02-20 01:51:50] [INFO] Ручная организация всех файлов...
+[2026-02-20 01:51:50] [ERROR] Ошибка организации C:\Users\Maria\Downloads\Materialy_dlya_trenera_Uchimsya_govorit_net_zaschita_ot_manipulyatsii_774.docx | Exception: The process cannot access the file because it is being used by another process.
+[2026-02-20 01:51:50] [ERROR] Ошибка организации C:\Users\Maria\Downloads\Nam_s_toboy_doverili_provesti_meropriatie__nam_nu.docx | Exception: The process cannot access the file because it is being used by another process.
+[2026-02-20 01:51:50] [ERROR] Ошибка организации C:\Users\Maria\Downloads\prilozhenie_1_grafik_-_plan.docx | Exception: The process cannot access the file because it is being used by another process.
+[2026-02-20 01:51:50] [ERROR] Ошибка организации C:\Users\Maria\Downloads\prilozhenie_2_individuaalnoe_zadanie.docx | Exception: The process cannot access the file because it is being used by another process.
+[2026-02-20 01:51:50] [INFO] Организовано файлов: 4
+[2026-02-20 01:52:16] [INFO] Начинаю поиск дубликатов...
+[2026-02-20 01:52:48] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\Materialy_dlya_trenera_Uchimsya_govorit_net_zaschita_ot_manipulyatsii_774.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\Materialy_dlya_trenera_Uchimsya_govorit_net_zaschita_ot_manipulyatsii_774.docx' because it is being used by another process.
+[2026-02-20 01:52:48] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\Nam_s_toboy_doverili_provesti_meropriatie__nam_nu.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\Nam_s_toboy_doverili_provesti_meropriatie__nam_nu.docx' because it is being used by another process.
+[2026-02-20 01:52:48] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\prilozhenie_1_grafik_-_plan.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\prilozhenie_1_grafik_-_plan.docx' because it is being used by another process.
+[2026-02-20 01:52:48] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\prilozhenie_2_individuaalnoe_zadanie.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\prilozhenie_2_individuaalnoe_zadanie.docx' because it is being used by another process.
+[2026-02-20 01:52:48] [INFO] Найдено групп дубликатов: 61
+[2026-02-20 01:56:07] [INFO] =====================================
+[2026-02-20 01:56:07] [INFO]     AutoOrganizer Pro v2.0
+[2026-02-20 01:56:07] [INFO] =====================================
+[2026-02-20 01:56:07] [INFO] Папка: C:\Users\Maria\Downloads
+[2026-02-20 01:56:07] [INFO] 
+[2026-02-20 01:56:07] [INFO] Горячие клавиши настроены: Ctrl+Shift+S, Ctrl+Shift+W, Ctrl+Shift+T
+[2026-02-20 01:56:07] [INFO] (Работают через консоль: O, W, T)
+[2026-02-20 01:56:07] [INFO] Веб-интерфейс: http://localhost:5000
+[2026-02-20 01:56:07] [INFO] Наблюдение за папкой запущено
+[2026-02-20 01:56:07] [INFO] Команды:
+[2026-02-20 01:56:07] [INFO]   [O] - Организовать сейчас
+[2026-02-20 01:56:07] [INFO]   [D] - Найти дубликаты
+[2026-02-20 01:56:07] [INFO]   [A] - Архивировать старые
+[2026-02-20 01:56:07] [INFO]   [W] - Открыть веб-интерфейс
+[2026-02-20 01:56:07] [INFO]   [T] - Вкл/выкл наблюдение
+[2026-02-20 01:56:07] [INFO]   [Q] - Выход
+[2026-02-20 01:56:07] [INFO] 
+[2026-02-20 01:56:18] [INFO] Начинаю поиск дубликатов...
+[2026-02-20 01:56:42] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\Materialy_dlya_trenera_Uchimsya_govorit_net_zaschita_ot_manipulyatsii_774.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\Materialy_dlya_trenera_Uchimsya_govorit_net_zaschita_ot_manipulyatsii_774.docx' because it is being used by another process.
+[2026-02-20 01:56:42] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\Nam_s_toboy_doverili_provesti_meropriatie__nam_nu.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\Nam_s_toboy_doverili_provesti_meropriatie__nam_nu.docx' because it is being used by another process.
+[2026-02-20 01:56:42] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\prilozhenie_1_grafik_-_plan.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\prilozhenie_1_grafik_-_plan.docx' because it is being used by another process.
+[2026-02-20 01:56:42] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\prilozhenie_2_individuaalnoe_zadanie.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\prilozhenie_2_individuaalnoe_zadanie.docx' because it is being used by another process.
+[2026-02-20 01:56:42] [INFO] Найдено групп дубликатов: 61
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (200 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: KHlebnikova.doc
+[2026-02-20 01:56:42] [INFO]   Удален: KHlebnikova (2).doc
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (197,5 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: ZHilishchnyi_kodek_iskhodnyi Хлебникова.doc
+[2026-02-20 01:56:42] [INFO]   Удален: ZHilishchnyi_kodek_iskhodnyi Хлебникова (3).doc
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (1012,82 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 48506 (1).zip
+[2026-02-20 01:56:42] [INFO]   Удален: 48506 (2).zip
+[2026-02-20 01:56:42] [INFO]   Удален: 48506 (3).zip
+[2026-02-20 01:56:42] [INFO]   Удален: 48506 (4).zip
+[2026-02-20 01:56:42] [INFO]   Удален: 48506 (5).zip
+[2026-02-20 01:56:42] [INFO]   Удален: 48506.zip
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (2,91 MB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: italian-fabrics-store (1).tar.gz
+[2026-02-20 01:56:42] [INFO]   Удален: italian-fabrics-store.tar.gz
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (3,17 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: w01Хлебникова (1).html
+[2026-02-20 01:56:42] [INFO]   Удален: w01Хлебникова (2).html
+[2026-02-20 01:56:42] [INFO]   Удален: w01Хлебникова.html
+[2026-02-20 01:56:42] [INFO]   Удален: w01Хлебникова.html (1).html
+[2026-02-20 01:56:42] [INFO]   Удален: w01Хлебникова.html.html
+[2026-02-20 01:56:42] [INFO]   Удален: w01Хлебникова.html.html
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (1,95 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: w02Хлебникова (1).html
+[2026-02-20 01:56:42] [INFO]   Удален: w02Хлебникова.html
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (1,05 MB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 015afda226f43bc7f4b5c7fbc11bd532 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 015afda226f43bc7f4b5c7fbc11bd532 (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 015afda226f43bc7f4b5c7fbc11bd532.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (27,67 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 17 вторая часть (1).xlsx
+[2026-02-20 01:56:42] [INFO]   Удален: 17_vtoraja_chast_1_.xlsx
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (1,26 MB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 18133ba8ff4d3e1dcd3447a99d4d8620 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 18133ba8ff4d3e1dcd3447a99d4d8620.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (1,82 MB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 34e2a4c4356e68b8436388a275f10840 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 34e2a4c4356e68b8436388a275f10840 (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 34e2a4c4356e68b8436388a275f10840.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (1,25 MB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 38.03.01 Экономика_ФГОС ВО_набор с 2021г. (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 38.03.01 Экономика_ФГОС ВО_набор с 2021г..pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (950,79 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 38.03.01_Э_БУАиА_УП_О_23 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 38.03.01_Э_БУАиА_УП_О_23.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (670,13 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 6f0704cb5608af9598aeff84eb2cc630 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 6f0704cb5608af9598aeff84eb2cc630 (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 6f0704cb5608af9598aeff84eb2cc630.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (211,28 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: 7e1355a9c727717d1fe156108a7177f9 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 7e1355a9c727717d1fe156108a7177f9 (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 7e1355a9c727717d1fe156108a7177f9.pdf
+[2026-02-20 01:56:42] [INFO]   Удален: 7e1355a9c727717d1fe156108a7177f9.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (881,59 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: a08dce1dc1dd271027b486f33b950d77 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: a08dce1dc1dd271027b486f33b950d77 (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: a08dce1dc1dd271027b486f33b950d77 (3).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: a08dce1dc1dd271027b486f33b950d77 (4).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: a08dce1dc1dd271027b486f33b950d77.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (583,33 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: ad9e827699edb248639dda3a6b7756c1 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: ad9e827699edb248639dda3a6b7756c1 (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: ad9e827699edb248639dda3a6b7756c1.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (1,69 MB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: bb41d86cca918a5b72f02b888da1c98c (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: bb41d86cca918a5b72f02b888da1c98c (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: bb41d86cca918a5b72f02b888da1c98c.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (742,17 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: bf4fa4dcdf5ceb6d4e399bfb63183c7d (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: bf4fa4dcdf5ceb6d4e399bfb63183c7d (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: bf4fa4dcdf5ceb6d4e399bfb63183c7d.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (422,42 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: CamScanner 2025-12-5 17.59 (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: CamScanner 2025-12-5 17.59 (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: CamScanner 2025-12-5 17.59.pdf
+[2026-02-20 01:56:42] [INFO] Группа дубликатов (656,99 KB):
+[2026-02-20 01:56:42] [INFO]   Оригинал: e6d6b6192594c64710cdf6193a9b310a (1).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: e6d6b6192594c64710cdf6193a9b310a (2).pdf
+[2026-02-20 01:56:42] [INFO]   Удален: e6d6b6192594c64710cdf6193a9b310a.pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (206,86 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: K1-V-2_KHlebnikova_2_ (1).docx
+[2026-02-20 01:56:43] [INFO]   Удален: K1-V-2_KHlebnikova_2_.docx
+[2026-02-20 01:56:43] [INFO]   Удален: K1-V-2_KHlebnikova (2).docx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (69,98 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: kh (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: kh.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (53,07 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: khl18.xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: хл18.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (26,94 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: lab_2_khlebnikova.docx
+[2026-02-20 01:56:43] [INFO]   Удален: LABORATORNAJA_RABOTA_2_20.09.2025.docx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (22,67 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: List_Microsoft_Excel (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: List_Microsoft_Excel.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (43,5 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: LR10_osnovnaja_chast_DZ (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: LR10_osnovnaja_chast_DZ_1_.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (41,17 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: LR13 (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: LR13.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (39,03 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: LR13_Rybin_is502 (2).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: LR13_Rybin_is502.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (49 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: LR14_SR (1).xls
+[2026-02-20 01:56:43] [INFO]   Удален: LR14_SR (2).xls
+[2026-02-20 01:56:43] [INFO]   Удален: LR14_SR (3).xls
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (597 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: LR15 (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: LR15.xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: LR15_1_.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (384,88 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: LR16_osnovnaja_chast (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: LR16_osnovnaja_chast (2).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: LR16_osnovnaja_chast.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (61,91 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: LR9_stat_match (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: LR9_stat_match.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (914,39 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: sibirskaya-prostranstvennaya-identichnost-i-mentalitet (1).pdf
+[2026-02-20 01:56:43] [INFO]   Удален: sibirskaya-prostranstvennaya-identichnost-i-mentalitet.pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (27,87 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: V-2_1  (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: V-2_1 .xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (154,74 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: w01Хлебникова (1).pdf
+[2026-02-20 01:56:43] [INFO]   Удален: w01Хлебникова (2).doc
+[2026-02-20 01:56:43] [INFO]   Удален: w01Хлебникова (2).pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (956,74 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: W01Хлебникова.pdf
+[2026-02-20 01:56:43] [INFO]   Удален: схема.pdf.pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (591,48 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: w02Хлебникова (1).pdf
+[2026-02-20 01:56:43] [INFO]   Удален: w02Хлебникова.pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (16,16 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: W17_2UWU (1).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: W17_2UWU.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (2,63 MB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: WhatsApp Scan 2025-10-07 at 13.18.58.pdf
+[2026-02-20 01:56:43] [INFO]   Удален: WhatsApp Scan 2025-10-07 at 13.18.58.pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (3,18 MB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: WhatsApp Scan 2025-10-09 at 15.49.08.pdf
+[2026-02-20 01:56:43] [INFO]   Удален: WhatsApp Scan 2025-10-09 at 15.49.08.pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (165,75 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: _KR5_V-2 (2).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: _KR5_V-2.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (165 B):
+[2026-02-20 01:56:43] [INFO]   Оригинал: ~$LR12.xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: ~$LR16_osnovnaja_chast (2).xlsx
+[2026-02-20 01:56:43] [INFO]   Удален: ~$_KR5_V-2.xlsx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (4,53 MB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: ангел да (1).pptx
+[2026-02-20 01:56:43] [INFO]   Удален: ангел да (2).pptx
+[2026-02-20 01:56:43] [INFO]   Удален: ангел да.pptx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (51,66 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: валковая (1).txt
+[2026-02-20 01:56:43] [INFO]   Удален: валковая (2).txt
+[2026-02-20 01:56:43] [INFO]   Удален: валковая.txt
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (520,96 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: Информационное_письмо_Конференция_им.А.В.Новикова. (1).pdf
+[2026-02-20 01:56:43] [INFO]   Удален: Информационное_письмо_Конференция_им.А.В.Новикова. (2).pdf
+[2026-02-20 01:56:43] [INFO]   Удален: Информационное_письмо_Конференция_им.А.В.Новикова..pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (344,84 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: Квитанция_МТИ(qr) (1).pdf
+[2026-02-20 01:56:43] [INFO]   Удален: Квитанция_МТИ(qr) (2).pdf
+[2026-02-20 01:56:43] [INFO]   Удален: Квитанция_МТИ(qr).pdf
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (47,71 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: курсовая по истории (3).docx
+[2026-02-20 01:56:43] [INFO]   Удален: ~WRL1533.tmp
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (313 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: лаб 3 Хлебникова.doc
+[2026-02-20 01:56:43] [INFO]   Удален: LAB_3_21.09.25.doc
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (3,09 MB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: Метод.рекомендации к написанию курсовых и ВКР (1).doc
+[2026-02-20 01:56:43] [INFO]   Удален: Метод.рекомендации к написанию курсовых и ВКР (2).doc
+[2026-02-20 01:56:43] [INFO]   Удален: Метод.рекомендации к написанию курсовых и ВКР (3).doc
+[2026-02-20 01:56:43] [INFO]   Удален: Метод.рекомендации к написанию курсовых и ВКР.doc
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (4,94 MB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: Национальный_проект_«Цифровая_экономика» (1).pptx
+[2026-02-20 01:56:43] [INFO]   Удален: Национальный_проект_«Цифровая_экономика».pptx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (12,79 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: НПЗаводы России (1).docx
+[2026-02-20 01:56:43] [INFO]   Удален: НПЗаводы России.docx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (185,25 KB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: Образец решения (1).docx
+[2026-02-20 01:56:43] [INFO]   Удален: Образец решения.docx
+[2026-02-20 01:56:43] [INFO] Группа дубликатов (5,38 MB):
+[2026-02-20 01:56:43] [INFO]   Оригинал: Расширенная Викторина (1).pptx
+[2026-02-20 01:56:44] [INFO]   Удален: Расширенная Викторина.pptx
+[2026-02-20 01:56:44] [INFO] Группа дубликатов (33,81 KB):
+[2026-02-20 01:56:44] [INFO]   Оригинал: Свостьяерва КР_13.122025 (1).docx
+[2026-02-20 01:56:44] [INFO]   Удален: Свостьяерва КР_13.122025 (2).docx
+[2026-02-20 01:56:44] [INFO]   Удален: Свостьяерва КР_13.122025.docx
+[2026-02-20 01:56:44] [INFO] Группа дубликатов (36,58 KB):
+[2026-02-20 01:56:44] [INFO]   Оригинал: Титульный_лист_Реферат (2).docx
+[2026-02-20 01:56:44] [INFO]   Удален: Титульный_лист_Реферат.docx
+[2026-02-20 01:56:44] [INFO] Группа дубликатов (4,29 MB):
+[2026-02-20 01:56:44] [INFO]   Оригинал: fotoХлебникова.png
+[2026-02-20 01:56:44] [INFO]   Удален: fotoХлебникова.png
+[2026-02-20 01:56:44] [INFO] Группа дубликатов (111,51 KB):
+[2026-02-20 01:56:44] [INFO]   Оригинал: IMG_20251212_123542_879 (1).jpg
+[2026-02-20 01:56:44] [INFO]   Удален: IMG_20251212_123542_879.jpg
+[2026-02-20 01:56:44] [INFO] Группа дубликатов (174,92 KB):
+[2026-02-20 01:56:44] [INFO]   Оригинал: Zoom_cm_ds_m7wSts-3OayCleJ55WFN0kn3A+2xIJuKnNeo@0cUV48XrPwAJW7dA_kceb1cab702472b7f_.exe
+[2026-02-20 01:56:44] [INFO]   Удален: Zoom_cm_fo42mnktZ9vvrZo4_mnnUiXvZbIxMAMyJtJY5-f1-eZhXu-lXNyugy@skKkj2DTyfRakZtD_k2275729eab4110ea_.exe
+[2026-02-20 01:56:44] [INFO] Группа дубликатов (17,59 KB):
+[2026-02-20 01:56:44] [INFO]   Оригинал: microsoft-office-ltsc-2024-pro-2025_03 (1).torrent
+[2026-02-20 01:56:44] [INFO]   Удален: microsoft-office-ltsc-2024-pro-2025_03.torrent
+[2026-02-20 01:56:44] [INFO] Группа дубликатов (244,5 KB):
+[2026-02-20 01:56:44] [INFO]   Оригинал: Semeinyi_kodeks_iskhodnyi (1) (3).doc
+[2026-02-20 01:56:44] [INFO]   Удален: Semeinyi_kodeks_iskhodnyi (1).doc
+[2026-02-20 01:56:44] [INFO] Группа дубликатов (52,56 KB):
+[2026-02-20 01:56:44] [INFO]   Оригинал: w01Хлебникова (2).pptx
+[2026-02-20 01:56:44] [INFO]   Удален: w01Хлебникова (3).pptx
+[2026-02-20 01:56:54] [INFO] Начинаю поиск дубликатов...
+[2026-02-20 01:57:17] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\Materialy_dlya_trenera_Uchimsya_govorit_net_zaschita_ot_manipulyatsii_774.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\Materialy_dlya_trenera_Uchimsya_govorit_net_zaschita_ot_manipulyatsii_774.docx' because it is being used by another process.
+[2026-02-20 01:57:17] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\Nam_s_toboy_doverili_provesti_meropriatie__nam_nu.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\Nam_s_toboy_doverili_provesti_meropriatie__nam_nu.docx' because it is being used by another process.
+[2026-02-20 01:57:17] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\prilozhenie_1_grafik_-_plan.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\prilozhenie_1_grafik_-_plan.docx' because it is being used by another process.
+[2026-02-20 01:57:17] [ERROR] Ошибка хеширования C:\Users\Maria\Downloads\prilozhenie_2_individuaalnoe_zadanie.docx | Exception: The process cannot access the file 'C:\Users\Maria\Downloads\prilozhenie_2_individuaalnoe_zadanie.docx' because it is being used by another process.
+[2026-02-20 01:57:17] [INFO] Найдено групп дубликатов: 0
+[2026-02-20 01:57:33] [INFO] Начинаю архивацию файлов старше 30 дней...
